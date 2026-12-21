@@ -1,0 +1,5 @@
+Validation Rule,Failed Records,Status
+Zero Quantity,0,PASSED
+Negative UnitPrice,2,FAILED
+Missing Invoice Number,0,PASSED
+Empty Invoice Number,0,PASSED

@@ -1,0 +1,9 @@
+Column,Data Type,Missing Values,Missing Percentage,Unique Values
+InvoiceNo,str,0,0.0,25900
+StockCode,str,0,0.0,4070
+Description,str,421,0.08,4223
+Quantity,int64,0,0.0,722
+InvoiceDate,str,0,0.0,23260
+UnitPrice,float64,0,0.0,1630
+CustomerID,float64,135037,25.16,4372
+Country,str,0,0.0,38

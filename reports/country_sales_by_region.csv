@@ -1,0 +1,39 @@
+Region,Country,Total_Quantity,Total_Revenue,Total_Transactions
+Africa,RSA,351,1002.3100000000001,1
+Asia,Japan,26016,37416.369999999995,19
+Asia,Singapore,5241,21279.29,7
+Europe,United Kingdom,4646906,9001744.094,18019
+Europe,Netherlands,200361,285446.34,94
+Europe,EIRE,147007,283140.52,288
+Europe,Germany,119154,228678.4,457
+Europe,France,112060,209625.37,392
+Europe,Spain,27933,61558.56,90
+Europe,Switzerland,30617,57067.6,54
+Europe,Belgium,23237,41196.34,98
+Europe,Sweden,36078,38367.83,36
+Europe,Norway,19336,36165.44,36
+Europe,Portugal,16231,33683.05,58
+Europe,Finland,10704,22546.08,41
+Europe,Channel Islands,9485,20440.54,26
+Europe,Denmark,8235,18955.34,18
+Europe,Italy,8112,17483.24,38
+Europe,Austria,4881,10198.68,17
+Europe,Poland,3684,7334.65,19
+Europe,Greece,1557,4760.52,5
+Europe,Iceland,2458,4310.0,7
+Europe,Malta,970,2725.59,5
+Europe,Lithuania,652,1661.06,4
+Europe,European Community,499,1300.25,4
+Europe,Czech Republic,671,826.74,2
+Middle East,Cyprus,6340,13502.85,16
+Middle East,Israel,4406,8129.41,8
+Middle East,United Arab Emirates,982,1902.28,3
+Middle East,Lebanon,386,1693.88,1
+Middle East,Bahrain,314,754.14,3
+Middle East,Saudi Arabia,80,145.92,1
+North America,USA,2458,3580.39,5
+Oceania,Australia,83891,138453.81,57
+Other / Unclassified,Hong Kong,4713,15483.0,11
+Other / Unclassified,Unspecified,3295,4740.94,13
+Other / Unclassified,Canada,2763,3666.38,6
+South America,Brazil,356,1143.6,1

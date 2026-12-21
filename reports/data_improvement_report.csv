@@ -1,0 +1,5 @@
+Metric,Before Improvement,After Improvement
+Total Rows,536641,536641
+Missing Descriptions,421,421
+Missing Customer IDs,135037,135037
+Negative Unit Prices,2,2

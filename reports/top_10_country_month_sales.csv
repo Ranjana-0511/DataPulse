@@ -1,0 +1,121 @@
+Country,Month,Revenue
+Australia,1,9017.710000000001
+Australia,2,14627.47
+Australia,3,17055.29
+Australia,4,333.40000000000003
+Australia,5,13628.51
+Australia,6,25164.77
+Australia,7,4767.57
+Australia,8,22489.2
+Australia,9,5031.7300000000005
+Australia,10,17150.53
+Australia,11,6805.99
+Australia,12,937.6
+Belgium,1,1154.05
+Belgium,2,2161.32
+Belgium,3,3333.58
+Belgium,4,1954.15
+Belgium,5,2727.0
+Belgium,6,4273.17
+Belgium,7,2473.62
+Belgium,8,3536.12
+Belgium,9,4197.82
+Belgium,10,5651.38
+Belgium,11,6229.41
+Belgium,12,3219.34
+EIRE,1,21656.52
+EIRE,2,9629.14
+EIRE,3,18783.23
+EIRE,4,7570.5
+EIRE,5,17916.31
+EIRE,6,20090.25
+EIRE,7,42689.65
+EIRE,8,12147.92
+EIRE,9,42476.2
+EIRE,10,23292.62
+EIRE,11,30388.05
+EIRE,12,16352.99
+France,1,17503.07
+France,2,8438.91
+France,3,14512.3
+France,4,4195.21
+France,5,17518.68
+France,6,15991.87
+France,7,9888.99
+France,8,13789.26
+France,9,23198.87
+France,10,25017.64
+France,11,30638.12
+France,12,16624.19
+Germany,1,16421.43
+Germany,2,8969.24
+Germany,3,14170.02
+Germany,4,11963.37
+Germany,5,25554.85
+Germany,6,13053.27
+Germany,7,15721.66
+Germany,8,19023.65
+Germany,9,17708.56
+Germany,10,30604.27
+Germany,11,25987.01
+Germany,12,22332.14
+Netherlands,1,26611.16
+Netherlands,2,22932.11
+Netherlands,3,22416.489999999998
+Netherlands,4,2976.56
+Netherlands,5,29185.88
+Netherlands,6,26843.09
+Netherlands,7,26.02
+Netherlands,8,39655.81
+Netherlands,9,26937.26
+Netherlands,10,40708.65
+Netherlands,11,25856.01
+Netherlands,12,20512.5
+Spain,1,7178.540000000001
+Spain,2,2093.7
+Spain,3,5326.65
+Spain,4,1785.65
+Spain,5,3257.6
+Spain,6,3332.44
+Spain,7,7574.02
+Spain,8,3325.91
+Spain,9,5163.74
+Spain,10,5078.65
+Spain,11,8523.97
+Spain,12,2115.16
+Sweden,1,3446.32
+Sweden,2,509.5
+Sweden,3,4540.58
+Sweden,4,809.1
+Sweden,5,2664.98
+Sweden,6,832.0
+Sweden,7,6802.09
+Sweden,8,1380.46
+Sweden,9,4575.21
+Sweden,10,5766.16
+Sweden,11,2612.71
+Sweden,12,2646.3
+Switzerland,1,4231.23
+Switzerland,2,2642.67
+Switzerland,3,1870.23
+Switzerland,4,1822.19
+Switzerland,5,3567.21
+Switzerland,6,7882.2
+Switzerland,7,3768.76
+Switzerland,8,4882.19
+Switzerland,9,8254.96
+Switzerland,10,8019.53
+Switzerland,11,8116.96
+Switzerland,12,1304.92
+United Kingdom,1,432995.4
+United Kingdom,2,407256.67
+United Kingdom,3,558458.89
+United Kingdom,4,441414.761
+United Kingdom,5,595250.39
+United Kingdom,6,553330.21
+United Kingdom,7,564406.021
+United Kingdom,8,537870.9
+United Kingdom,9,860104.362
+United Kingdom,10,876246.45
+United Kingdom,11,1277409.79
+United Kingdom,12,1062384.34

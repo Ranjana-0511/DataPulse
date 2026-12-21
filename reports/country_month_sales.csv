@@ -1,0 +1,297 @@
+Country,Month,Revenue
+Australia,1,9017.710000000001
+Australia,2,14627.47
+Australia,3,17055.29
+Australia,4,333.40000000000003
+Australia,5,13628.51
+Australia,6,25164.77
+Australia,7,4767.57
+Australia,8,22489.2
+Australia,9,5031.7300000000005
+Australia,10,17150.53
+Australia,11,6805.99
+Australia,12,937.6
+Austria,2,518.36
+Austria,3,1708.12
+Austria,4,680.78
+Austria,5,1249.43
+Austria,6,-24.2
+Austria,7,1191.95
+Austria,8,1516.08
+Austria,10,1043.78
+Austria,11,1329.78
+Austria,12,940.24
+Bahrain,1,-205.74
+Bahrain,5,548.4
+Bahrain,12,205.74
+Belgium,1,1154.05
+Belgium,2,2161.32
+Belgium,3,3333.58
+Belgium,4,1954.15
+Belgium,5,2727.0
+Belgium,6,4273.17
+Belgium,7,2473.62
+Belgium,8,3536.12
+Belgium,9,4197.82
+Belgium,10,5651.38
+Belgium,11,6229.41
+Belgium,12,3219.34
+Brazil,4,1143.6
+Canada,3,140.54
+Canada,5,534.24
+Canada,6,1171.46
+Canada,7,1768.58
+Canada,8,51.559999999999995
+Channel Islands,1,645.08
+Channel Islands,2,1784.71
+Channel Islands,3,3509.33
+Channel Islands,4,293.0
+Channel Islands,5,903.79
+Channel Islands,6,2060.0299999999997
+Channel Islands,8,4882.63
+Channel Islands,9,1321.65
+Channel Islands,10,2623.32
+Channel Islands,11,1495.17
+Channel Islands,12,557.6800000000001
+Cyprus,1,547.5
+Cyprus,2,4013.55
+Cyprus,3,938.39
+Cyprus,4,-35.8
+Cyprus,6,1109.32
+Cyprus,9,196.35
+Cyprus,10,4153.97
+Cyprus,11,439.66
+Cyprus,12,1495.82
+Czech Republic,2,549.26
+Czech Republic,4,-57.51
+Czech Republic,10,277.48
+Czech Republic,11,-61.51
+Denmark,2,399.22
+Denmark,3,3978.9900000000002
+Denmark,5,515.7
+Denmark,6,3261.15
+Denmark,7,376.24
+Denmark,8,78.6
+Denmark,9,4570.16
+Denmark,10,1438.11
+Denmark,11,2699.57
+Denmark,12,1450.4
+EIRE,1,21656.52
+EIRE,2,9629.14
+EIRE,3,18783.23
+EIRE,4,7570.5
+EIRE,5,17916.31
+EIRE,6,20090.25
+EIRE,7,42689.65
+EIRE,8,12147.92
+EIRE,9,42476.2
+EIRE,10,23292.62
+EIRE,11,30388.05
+EIRE,12,16352.99
+European Community,4,191.4
+European Community,6,423.55
+European Community,7,676.8
+Finland,1,889.02
+Finland,2,205.16
+Finland,3,5924.62
+Finland,4,1626.81
+Finland,6,329.56
+Finland,7,2996.73
+Finland,8,1371.55
+Finland,9,1105.45
+Finland,10,2804.12
+Finland,11,2950.24
+Finland,12,2123.48
+France,1,17503.07
+France,2,8438.91
+France,3,14512.3
+France,4,4195.21
+France,5,17518.68
+France,6,15991.87
+France,7,9888.99
+France,8,13789.26
+France,9,23198.87
+France,10,25017.64
+France,11,30638.12
+France,12,16624.19
+Germany,1,16421.43
+Germany,2,8969.24
+Germany,3,14170.02
+Germany,4,11963.37
+Germany,5,25554.85
+Germany,6,13053.27
+Germany,7,15721.66
+Germany,8,19023.65
+Germany,9,17708.56
+Germany,10,30604.27
+Germany,11,25987.01
+Germany,12,22332.14
+Greece,1,2661.24
+Greece,3,387.31
+Greece,4,609.74
+Greece,7,371.24
+Greece,12,680.99
+Hong Kong,1,2230.96
+Hong Kong,3,0.0
+Hong Kong,4,1539.64
+Hong Kong,5,1966.16
+Hong Kong,6,633.96
+Hong Kong,8,2813.9500000000003
+Hong Kong,9,0.0
+Hong Kong,10,723.57
+Hong Kong,11,0.0
+Iceland,1,475.39
+Iceland,4,636.25
+Iceland,6,382.52
+Iceland,8,584.9100000000001
+Iceland,10,1294.32
+Iceland,12,936.61
+Israel,1,379.84000000000003
+Israel,2,779.1
+Israel,4,110.0
+Israel,7,1430.75
+Israel,8,4873.8099999999995
+Israel,9,423.73
+Israel,10,132.18
+Israel,12,-227.44
+Italy,1,2361.36
+Italy,2,251.5
+Italy,3,1778.91
+Italy,4,737.8299999999999
+Italy,5,587.45
+Italy,6,162.27
+Italy,7,147.1
+Italy,8,1934.8
+Italy,9,279.8
+Italy,10,3410.79
+Italy,11,4243.75
+Italy,12,994.95
+Japan,1,-109.8
+Japan,2,5780.8099999999995
+Japan,3,-73.66
+Japan,4,4871.83
+Japan,5,1351.45
+Japan,6,1607.04
+Japan,7,3854.4
+Japan,8,-49.79
+Japan,9,112.07999999999998
+Japan,10,1948.0400000000002
+Japan,11,8460.08
+Japan,12,7588.139999999999
+Lebanon,1,1693.88
+Lithuania,12,1661.06
+Malta,6,850.41
+Malta,8,1103.25
+Malta,11,582.62
+Malta,12,-30.81
+Netherlands,1,26611.16
+Netherlands,2,22932.11
+Netherlands,3,22416.489999999998
+Netherlands,4,2976.56
+Netherlands,5,29185.88
+Netherlands,6,26843.09
+Netherlands,7,26.02
+Netherlands,8,39655.81
+Netherlands,9,26937.26
+Netherlands,10,40708.65
+Netherlands,11,25856.01
+Netherlands,12,20512.5
+Norway,2,630.9
+Norway,3,304.67999999999995
+Norway,6,5886.860000000001
+Norway,7,890.0699999999999
+Norway,8,1984.46
+Norway,9,8678.94
+Norway,10,3687.23
+Norway,11,6527.5
+Norway,12,6572.82
+Poland,1,613.22
+Poland,2,604.05
+Poland,3,303.39
+Poland,4,705.8399999999999
+Poland,5,1522.37
+Poland,6,264.74
+Poland,7,678.45
+Poland,8,401.8
+Poland,9,529.25
+Poland,11,1341.8700000000001
+Poland,12,248.16
+Portugal,1,3998.11
+Portugal,2,1213.9
+Portugal,3,2660.85
+Portugal,4,1687.75
+Portugal,5,587.8299999999999
+Portugal,6,879.51
+Portugal,7,2287.85
+Portugal,8,1206.4
+Portugal,9,1433.22
+Portugal,10,5562.18
+Portugal,11,2603.3
+Portugal,12,5182.07
+RSA,10,1002.3100000000001
+Saudi Arabia,2,145.92
+Saudi Arabia,3,-14.75
+Singapore,1,2053.07
+Singapore,4,2118.74
+Singapore,7,3949.32
+Singapore,10,999.2600000000002
+Spain,1,7178.540000000001
+Spain,2,2093.7
+Spain,3,5326.65
+Spain,4,1785.65
+Spain,5,3257.6
+Spain,6,3332.44
+Spain,7,7574.02
+Spain,8,3325.91
+Spain,9,5163.74
+Spain,10,5078.65
+Spain,11,8523.97
+Spain,12,2115.16
+Sweden,1,3446.32
+Sweden,2,509.5
+Sweden,3,4540.58
+Sweden,4,809.1
+Sweden,5,2664.98
+Sweden,6,832.0
+Sweden,7,6802.09
+Sweden,8,1380.46
+Sweden,9,4575.21
+Sweden,10,5766.16
+Sweden,11,2612.71
+Sweden,12,2646.3
+Switzerland,1,4231.23
+Switzerland,2,2642.67
+Switzerland,3,1870.23
+Switzerland,4,1822.19
+Switzerland,5,3567.21
+Switzerland,6,7882.2
+Switzerland,7,3768.76
+Switzerland,8,4882.19
+Switzerland,9,8254.96
+Switzerland,10,8019.53
+Switzerland,11,8116.96
+Switzerland,12,1304.92
+USA,4,383.95
+USA,10,731.6899999999999
+USA,12,615.28
+United Arab Emirates,2,889.24
+United Arab Emirates,9,1013.04
+United Kingdom,1,432995.4
+United Kingdom,2,407256.67
+United Kingdom,3,558458.89
+United Kingdom,4,441414.761
+United Kingdom,5,595250.39
+United Kingdom,6,553330.21
+United Kingdom,7,564406.021
+United Kingdom,8,537870.9
+United Kingdom,9,860104.362
+United Kingdom,10,876246.45
+United Kingdom,11,1277409.79
+United Kingdom,12,1062384.34
+Unspecified,4,299.1
+Unspecified,5,1055.8700000000001
+Unspecified,6,185.78
+Unspecified,7,1419.11
+Unspecified,8,531.03
+Unspecified,9,284.3
+Unspecified,11,965.75
